@@ -54,5 +54,5 @@ Zapier / Make.com, Google Sheets, Email Automation
 ---
 
 ## Contact
-📧 Email: your-email-here  
-🔗 LinkedIn / Portfolio: link-here
+📧 Email: osujiamarachi70@gmail.com  
+instagram: @Ivon 
